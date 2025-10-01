@@ -1,0 +1,70 @@
+.gradient-text { 
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    background-clip: text; 
+}
+
+.hover-scale { 
+    transition: transform 0.3s ease; 
+}
+
+.hover-scale:hover { 
+    transform: scale(1.05); 
+}
+
+.story-ring { 
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2666 75%, #bc1888 100%); 
+}
+
+.scrollbar-hide::-webkit-scrollbar { 
+    display: none; 
+}
+
+.scrollbar-hide { 
+    -ms-overflow-style: none; 
+    scrollbar-width: none; 
+}
+
+/* 1. Logika Tombol Follow/Following */
+.follow-checkbox { 
+    display: none; 
+}
+
+.follow-checkbox:checked + .follow-btn { 
+    display: none; 
+}
+
+.follow-checkbox:checked ~ .following-btn { 
+    display: inline-flex; 
+}
+
+/* 2. Logika Modal untuk Postingan Foto */
+.post-modal { 
+    display: none; 
+}
+
+.post-modal:target { 
+    display: flex; 
+}
+
+/* 3. Logika Tombol Like pada Postingan di Modal */
+.like-checkbox { 
+    display: none; 
+}
+
+.like-checkbox:checked + .like-button .fa-solid { 
+    display: inline; 
+} /* Tampilkan hati penuh */
+
+.like-checkbox:checked + .like-button .fa-regular { 
+    display: none; 
+} /* Sembunyikan hati kosong */
+
+.like-checkbox:not(:checked) + .like-button .fa-solid { 
+    display: none; 
+} /* Sembunyikan hati penuh */
+
+.like-checkbox:not(:checked) + .like-button .fa-regular { 
+    display: inline; 
+} /* Tampilkan hati kosong */

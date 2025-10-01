@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@catiezbrry_ - Instagram</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/costum.css">
+</head>
+<body>
+    <!-- Navbar - Bootstrap Component -->
+    <nav class="navbar navbar-ig navbar-light sticky-top">
+        <div class="container">
+            <!-- Nesting Grid: navbar menggunakan container -->
+            <div class="row w-100 align-items-center">
+                <div class="col-4">
+                    <a class="navbar-brand" href="#">Instagram</a>
+                </div>
+                <div class="col-4 text-center">
+                    <input type="text" class="form-control form-control-sm d-none d-md-block" placeholder="Cari">
+                </div>
+                <div class="col-4 text-end">
+                    <i class="fas fa-home fs-5 me-3"></i>
+                    <i class="fas fa-paper-plane fs-5 me-3"></i>
+                    <i class="far fa-compass fs-5 me-3"></i>
+                    <i class="far fa-heart fs-5"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <div class="container py-4">
+        <!-- Profile Header Section -->
+        <div class="profile-header p-4 mb-4">
+            <!-- Grid dengan Breakpoints dan Order -->
+            <div class="row">
+                <!-- Profile Picture - Order changes on mobile -->
+                <div class="col-12 col-md-4 text-center text-md-start mb-4 mb-md-0 order-1 order-md-1">
+                    <img src="assets/img/sasa.jpeg" alt="Profile" class="profile-pic">
+                </div>
+                
+                <!-- Profile Info - Order changes on mobile -->
+                <div class="col-12 col-md-8 order-2 order-md-2">
+                    <!-- Nested Grid untuk username dan tombol -->
+                    <div class="row mb-3 align-items-center">
+                        <div class="col-12 col-sm-auto mb-2 mb-sm-0">
+                            <h4 class="mb-0">catiezbrry_</h4>
+                        </div>
+                        <!-- Tombol dengan order responsif -->
+                        <div class="col-12 col-sm-auto order-3 order-sm-2">
+                            <button class="btn btn-ig btn-ig-primary me-2">
+                                <i class="fas fa-user-plus"></i> Follow
+                            </button>
+                            <button class="btn btn-ig">
+                                <i class="fas fa-comment"></i> Pesan
+                            </button>
+                        </div>
+                        <div class="col-auto ms-auto order-2 order-sm-3 d-none d-sm-block">
+                            <i class="fas fa-ellipsis-h fs-5"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Stats dengan Grid Responsif -->
+                    <div class="row mb-3 profile-stats">
+                        <div class="col-4 col-md-auto">
+                            <span>12</span> postingan
+                        </div>
+                        <div class="col-4 col-md-auto">
+                            <span>572</span> pengikut
+                        </div>
+                        <div class="col-4 col-md-auto">
+                            <span>210</span> mengikuti
+                        </div>
+                    </div>
+                    
+                    <!-- Bio Section -->
+                    <div class="bio-section">
+                        <strong>sasaa🍓</strong><br>
+                        <span>i've been wishing that i was next to 🫵🏻</span><br>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feed Section dengan Grid Lanjutan -->
+        <div class="row g-2 g-md-3">
+            <!-- Fitur Grid Lanjutan: 
+                 - Breakpoints: col, col-sm-6, col-md-4, col-lg-3
+                 - Offset pada beberapa item untuk variasi
+                 - Nesting grid pada beberapa card
+            -->
+            
+            <!-- Photo 1 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/reading.jpeg" alt="Post 1">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 210
+                            <i class="fas fa-comment ms-3"></i> 6
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 2 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/they.jpeg" alt="Post 2">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 189
+                            <i class="fas fa-comment ms-3"></i> 5
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 3 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/cat.jpeg" alt="Post 3">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 115
+                            <i class="fas fa-comment ms-3"></i> 2
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 4 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/sasa luqman.jpeg" alt="Post 4">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 147
+                            <i class="fas fa-comment ms-3"></i> 8
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 5 dengan Offset pada tablet -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/kerang.jpeg" alt="Post 5">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 105
+                            <i class="fas fa-comment ms-3"></i> 2
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 6 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/bird.jpeg" alt="Post 6">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 131
+                            <i class="fas fa-comment ms-3"></i> 8
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 7 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/sasa2.jpeg" alt="Post 7">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 276
+                            <i class="fas fa-comment ms-3"></i> 10
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 8 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/fun.jpeg" alt="Post 8">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 100
+                            <i class="fas fa-comment ms-3"></i> 5
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 9 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/dcofe.jpeg" alt="Post 9">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 181 
+                            <i class="fas fa-comment ms-3"></i> 11
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 10 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/pantai.jpeg" alt="Post 10">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 99
+                            <i class="fas fa-comment ms-3"></i> 2
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 11 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/sasa w elak.jpeg" alt="Post 11">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 153
+                            <i class="fas fa-comment ms-3"></i> 10
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 12 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="feed-item">
+                    <img src="assets/img/birthday.jpeg" alt="Post 12">
+                    <div class="feed-item-overlay">
+                        <div class="text-center">
+                            <i class="fas fa-heart"></i> 82
+                            <i class="fas fa-comment ms-3"></i> 1
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer dengan Nested Grid -->
+    <footer class="footer-ig">
+        <div class="container">
+            <div class="row">
+                <!-- Footer Links dengan Grid Responsif -->
+                <div class="col-12 col-md-8 offset-md-2 text-center">
+                    <div class="row mb-3">
+                        <div class="col-6 col-sm-4 col-md-auto">
+                            <a href="#" class="text-decoration-none text-muted">Tentang</a>
+                        </div>
+                        <div class="col-6 col-sm-4 col-md-auto">
+                            <a href="#" class="text-decoration-none text-muted">Blog</a>
+                        </div>
+                        <div class="col-6 col-sm-4 col-md-auto">
+                            <a href="#" class="text-decoration-none text-muted">Pekerjaan</a>
+                        </div>
+                        <div class="col-6 col-sm-4 col-md-auto">
+                            <a href="#" class="text-decoration-none text-muted">Bantuan</a>
+                        </div>
+                        <div class="col-6 col-sm-4 col-md-auto">
+                            <a href="#" class="text-decoration-none text-muted">API</a>
+                        </div>
+                        <div class="col-6 col-sm-4 col-md-auto">
+                            <a href="#" class="text-decoration-none text-muted">Privasi</a>
+                        </div>
+                        <div class="col-6 col-sm-4 col-md-auto">
+                            <a href="#" class="text-decoration-none text-muted">Ketentuan</a>
+                        </div>
+                        <div class="col-6 col-sm-4 col-md-auto">
+                            <a href="#" class="text-decoration-none text-muted">Lokasi</a>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <p class="mb-0">© 2025 Instagram Clone - Bootstrap 5 Demo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
